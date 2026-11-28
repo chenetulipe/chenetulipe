@@ -1,12 +1,8 @@
 <div align="center">
 
-# Salut 👋, moi c'est chene
+# Salut, moi c'est chene
 
-<a href="https://github.com/chenetulipe">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1400&color=C04BFF&center=true&vCenter=true&width=720&height=45&lines=Romhacking+%26+reverse+engineering;Fan-traductions+FR+Persona+%2F+SMT;Outils+de+r%C3%A9injection+%26+patchers+locaux" alt="Romhacking, reverse engineering, fan-traductions FR" />
-</a>
-
-<br/>
+Je fais de la fan-traduction française de jeux Atlus (Persona, Shin Megami Tensei) et les outils qui vont avec.
 
 [![Site](https://img.shields.io/badge/Le_Grimoire_du_Cœur-CE1126?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://personalegrimoireducoeur.fr/)
 [![Organisation](https://img.shields.io/badge/Grimoire--du--Coeur-002654?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Grimoire-du-Coeur)
@@ -17,19 +13,17 @@
 
 ---
 
-# 💫 À propos
+## À propos
 
-- 🌍 Je traduis en français des jeux **Persona** et **Shin Megami Tensei** qui n'ont jamais eu de sortie FR officielle
-- 🔧 Reverse engineering de formats propriétaires : scripts, EBOOT, textures, interfaces, tables de caractères
-- 🛠️ Je développe des **outils Python** et des **patchers web locaux** pour extraire, traduire, vérifier et réinjecter
-- 📚 Membre de **[Grimoire du Cœur](https://github.com/Grimoire-du-Coeur)**, le portail communautaire des patchs Atlus en français
-- 🎮 Plateformes : **PSP**, **Virtual Boy**, **PC**
-- 💬 Demande-moi : romhacking, localisation de jeux, patchs `xdelta` / `bsdiff`
-- 🤝 Ouvert aux collaborations sur des projets de fan-traduction Atlus
+Je suis membre de [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur), un projet communautaire qui regroupe des patchs français pour des jeux Atlus jamais sortis en français.
+
+Mon travail consiste surtout à ouvrir les formats des jeux (scripts, EBOOT, textures, interfaces, tables de caractères) pour en extraire le texte, le traduire, puis le réinjecter. J'écris pour cela des outils en Python et des patchers web qui tournent en local. Les jeux traités sont sur PSP, Virtual Boy et PC.
+
+Si tu bosses sur une fan-traduction Atlus ou que tu as une question sur le romhacking ou les patchs `xdelta` / `bsdiff`, n'hésite pas à écrire.
 
 ---
 
-# 🚀 Projets à la une
+## Projets
 
 <div align="center">
 
@@ -45,16 +39,16 @@
 
 </div>
 
-| Projet | Description | Stack |
+| Projet | Description | Plateforme |
 | :-- | :-- | :-- |
-| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Traduction française de *Persona 2: Innocent Sin* sur PSP : pack de textures HD, outils d'extraction et de réinjection (scripts, EBOOT, audio, images) et patcher `xdelta` web | **Langage :** Python<br>**Patch :** xdelta<br>**Plateforme :** PSP |
-| **[JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** | Traduction française intégrale de *Jack Bros.* sur Virtual Boy : patcher web local, outils de recompilation et documentation de romhacking | **Outils :** recompilation, patcher web local<br>**Plateforme :** Virtual Boy |
-| **[SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** | Adaptation française de *SMT: Synchronicity Prologue* : patch différentiel local, textures FR, accents, manuel traduit et intégration Discord Rich Presence | **Patch :** différentiel local<br>**Intégration :** Discord Rich Presence<br>**Plateforme :** PC |
-| **[Le Grimoire du Cœur](https://personalegrimoireducoeur.fr/)** | Portail communautaire : patchs FR, projets en cours et catalogue des œuvres Atlus disponibles en français | **Web :** site communautaire |
+| [P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) | Traduction française de *Persona 2: Innocent Sin*. Pack de textures HD, outils d'extraction et de réinjection (scripts, EBOOT, audio, images), patcher `xdelta` web. | PSP |
+| [JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) | Traduction française complète de *Jack Bros.*. Patcher web local, outils de recompilation, documentation de romhacking. | Virtual Boy |
+| [SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) | Adaptation française de *SMT: Synchronicity Prologue*. Patch différentiel local, textures FR, accents, manuel traduit, Discord Rich Presence. | PC |
+| [Le Grimoire du Cœur](https://personalegrimoireducoeur.fr/) | Site de la communauté : patchs FR, projets en cours, catalogue des jeux Atlus disponibles en français. | Web |
 
 ---
 
-# 🆕 Derniers dépôts publics
+## Derniers dépôts
 
 <!-- REPOS:START -->
 | Projet | Description | Langage | Mis à jour |
@@ -64,11 +58,11 @@
 | **[SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** | Adaptation française de SMT: Synchronicity Prologue (PC) | | |
 <!-- REPOS:END -->
 
-<sub>Ce tableau se met à jour automatiquement chaque jour grâce à une GitHub Action.</sub>
+<sub>Tableau mis à jour chaque jour par une GitHub Action.</sub>
 
 ---
 
-# 💻 Stack
+## Langages
 
 <div align="center">
 
@@ -76,48 +70,31 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Batch](https://img.shields.io/badge/Batch-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
-![Discord](https://img.shields.io/badge/Discord_RPC-5865F2?style=for-the-badge&logo=discord&logoColor=white)
-
-![Reverse engineering](https://img.shields.io/badge/Reverse_engineering-1f2937?style=for-the-badge)
-![Romhacking](https://img.shields.io/badge/Romhacking-1f2937?style=for-the-badge)
-![xdelta](https://img.shields.io/badge/xdelta_/_bsdiff-1f2937?style=for-the-badge)
-![Localisation](https://img.shields.io/badge/Localisation_FR-1f2937?style=for-the-badge)
 
 </div>
 
 ---
 
-# 📊 Statistiques GitHub
+## Statistiques GitHub
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chenetulipe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Stats GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=chenetulipe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Statistiques GitHub de chenetulipe" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenetulipe&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Langages les plus utilisés" />
 
-<img src="https://streak-stats.demolab.com/?user=chenetulipe&theme=tokyonight&hide_border=true" alt="Streak GitHub" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=chenetulipe&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="Trophées GitHub" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chenetulipe&theme=tokyo-night&hide_border=true&area=true" alt="Graphique d'activité" />
+<img src="https://streak-stats.demolab.com/?user=chenetulipe&theme=tokyonight&hide_border=true" alt="Série de contributions" />
 
 </div>
 
 ---
 
-# 📫 Me retrouver
+## Contact
 
-| | |
-| :-- | :-- |
-| 🐙 **GitHub** | [@chenetulipe](https://github.com/chenetulipe) |
-| 🏛️ **Organisation** | [Grimoire-du-Coeur](https://github.com/Grimoire-du-Coeur) |
-| 🌐 **Site** | [personalegrimoireducoeur.fr](https://personalegrimoireducoeur.fr/) |
-| ▶️ **YouTube** | [@chenetulipe](https://www.youtube.com/@chenetulipe) |
-| 🐦 **X** | [@chenetulipe15](https://x.com/chenetulipe15) |
-
-<div align="center">
-
-<sub>Persona / SMT · Patchs FR · Reverse engineering · Outils locaux</sub>
-
-</div>
+- GitHub : [@chenetulipe](https://github.com/chenetulipe)
+- Organisation : [Grimoire-du-Coeur](https://github.com/Grimoire-du-Coeur)
+- Site : [personalegrimoireducoeur.fr](https://personalegrimoireducoeur.fr/)
+- YouTube : [@chenetulipe](https://www.youtube.com/@chenetulipe)
+- X : [@chenetulipe15](https://x.com/chenetulipe15)
