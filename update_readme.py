@@ -21,8 +21,8 @@ PROFILE_REPO = f"{USER}/{USER}"
 MAX_ROWS = 6
 
 README = Path(__file__).resolve().parent.parent / "README.md"
-START = "<!-- REPOS:START -->"
-END = "<!-- REPOS:END -->"
+REPOS_MARKERS = ("<!-- REPOS:START -->", "<!-- REPOS:END -->")
+STARS_MARKERS = ("<!-- STARS:START -->", "<!-- STARS:END -->")
 API = "https://api.github.com"
 
 
@@ -86,17 +86,27 @@ def render(repos: list[dict]) -> str:
     return "\n".join(lines)
 
 
-def replace_section(content: str, table: str) -> str:
-    pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.DOTALL)
+def render_total_stars(repos: list[dict]) -> str:
+    total = sum(r.get("stargazers_count", 0) for r in repos)
+    return (
+        f"![Étoiles au total](https://img.shields.io/badge/"
+        f"%C3%89toiles_au_total-{total}-yellow?style=for-the-badge&logo=github)"
+    )
+
+
+def replace_section(content: str, markers: tuple[str, str], body: str) -> str:
+    start, end = markers
+    pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.DOTALL)
     if not pattern.search(content):
-        raise SystemExit(f"Marqueurs {START} / {END} introuvables dans le README.")
-    return pattern.sub(lambda _: f"{START}\n{table}\n{END}", content)
+        raise SystemExit(f"Marqueurs {start} / {end} introuvables dans le README.")
+    return pattern.sub(lambda _: f"{start}\n{body}\n{end}", content)
 
 
 def main() -> int:
-    table = render(collect())
+    repos = collect()
     content = README.read_text(encoding="utf-8")
-    updated = replace_section(content, table)
+    updated = replace_section(content, REPOS_MARKERS, render(repos))
+    updated = replace_section(updated, STARS_MARKERS, render_total_stars(repos))
     if updated != content:
         README.write_text(updated, encoding="utf-8")
         print("README mis à jour.")

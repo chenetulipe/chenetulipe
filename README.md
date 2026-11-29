@@ -68,6 +68,10 @@ Si tu bosses sur une fan-traduction Atlus ou que tu as une question sur le romha
 
 <div align="center">
 
+<!-- STARS:START -->
+<!-- STARS:END -->
+
+
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=chenetulipe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Statistiques GitHub de chenetulipe" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenetulipe&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Langages les plus utilisés" />
 
