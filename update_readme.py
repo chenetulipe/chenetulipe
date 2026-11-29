@@ -69,16 +69,17 @@ def clean(text: str | None) -> str:
 def render(repos: list[dict]) -> str:
     repos = sorted(repos, key=lambda r: r["pushed_at"], reverse=True)[:MAX_ROWS]
     lines = [
-        "| Projet | Description | Langage | Mis à jour |",
-        "| :-- | :-- | :-- | :-- |",
+        "| Projet | Description | Langage | Étoiles | Mis à jour |",
+        "| :-- | :-- | :-- | :-- | :-- |",
     ]
     for r in repos:
         lines.append(
-            "| **[{name}]({url})** | {desc} | {lang} | {date} |".format(
+            "| **[{name}]({url})** | {desc} | {lang} | {stars} | {date} |".format(
                 name=r["name"],
                 url=r["html_url"],
                 desc=clean(r.get("description")),
                 lang=r.get("language") or "",
+                stars=r.get("stargazers_count", 0),
                 date=r["pushed_at"][:10],
             )
         )

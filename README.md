@@ -25,37 +25,23 @@ Si tu bosses sur une fan-traduction Atlus ou que tu as une question sur le romha
 
 ## Projets
 
-<div align="center">
-
-<a href="https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Grimoire-du-Coeur&repo=P2-IS-FR-PSP&theme=tokyonight&hide_border=true" alt="P2-IS-FR-PSP" />
-</a>
-<a href="https://github.com/Grimoire-du-Coeur/JackBros-FR-VB">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Grimoire-du-Coeur&repo=JackBros-FR-VB&theme=tokyonight&hide_border=true" alt="JackBros-FR-VB" />
-</a>
-<a href="https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gc-ultimate117&repo=SMT-Synchronicity-FR-PC&theme=tokyonight&hide_border=true" alt="SMT-Synchronicity-FR-PC" />
-</a>
-
-</div>
-
-| Projet | Description | Plateforme |
-| :-- | :-- | :-- |
-| [P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) | Traduction française de *Persona 2: Innocent Sin*. Pack de textures HD, outils d'extraction et de réinjection (scripts, EBOOT, audio, images), patcher `xdelta` web. | PSP |
-| [JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) | Traduction française complète de *Jack Bros.*. Patcher web local, outils de recompilation, documentation de romhacking. | Virtual Boy |
-| [SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) | Adaptation française de *SMT: Synchronicity Prologue*. Patch différentiel local, textures FR, accents, manuel traduit, Discord Rich Presence. | PC |
-| [Le Grimoire du Cœur](https://personalegrimoireducoeur.fr/) | Site de la communauté : patchs FR, projets en cours, catalogue des jeux Atlus disponibles en français. | Web |
+| Projet | Description | Plateforme | Étoiles |
+| :-- | :-- | :-- | :-- |
+| [P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) | Traduction française de *Persona 2: Innocent Sin*. Pack de textures HD, outils d'extraction et de réinjection (scripts, EBOOT, audio, images), patcher `xdelta` web. | PSP | [![Étoiles](https://img.shields.io/github/stars/Grimoire-du-Coeur/P2-IS-FR-PSP?style=flat-square&logo=github&label=)](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/stargazers) |
+| [JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) | Traduction française complète de *Jack Bros.*. Patcher web local, outils de recompilation, documentation de romhacking. | Virtual Boy | [![Étoiles](https://img.shields.io/github/stars/Grimoire-du-Coeur/JackBros-FR-VB?style=flat-square&logo=github&label=)](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB/stargazers) |
+| [SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) | Adaptation française de *SMT: Synchronicity Prologue*. Patch différentiel local, textures FR, accents, manuel traduit, Discord Rich Presence. | PC | [![Étoiles](https://img.shields.io/github/stars/gc-ultimate117/SMT-Synchronicity-FR-PC?style=flat-square&logo=github&label=)](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC/stargazers) |
+| [Le Grimoire du Cœur](https://personalegrimoireducoeur.fr/) | Site de la communauté : patchs FR, projets en cours, catalogue des jeux Atlus disponibles en français. | Web | |
 
 ---
 
 ## Derniers dépôts
 
 <!-- REPOS:START -->
-| Projet | Description | Langage | Mis à jour |
-| :-- | :-- | :-- | :-- |
-| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction FR de Persona 2: Innocent Sin (PSP) | | |
-| **[JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** | Traduction française intégrale de Jack Bros. (Virtual Boy) | | |
-| **[SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** | Adaptation française de SMT: Synchronicity Prologue (PC) | | |
+| Projet | Description | Langage | Étoiles | Mis à jour |
+| :-- | :-- | :-- | :-- | :-- |
+| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction FR de Persona 2: Innocent Sin (PSP) | | | |
+| **[JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** | Traduction française intégrale de Jack Bros. (Virtual Boy) | | | |
+| **[SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** | Adaptation française de SMT: Synchronicity Prologue (PC) | | | |
 <!-- REPOS:END -->
 
 <sub>Tableau mis à jour chaque jour par une GitHub Action.</sub>
