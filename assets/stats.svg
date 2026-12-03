@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 76" width="100%" fill="none">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="75" rx="8" fill="#09090b" stroke="#27272a"/>
+
+  <!-- Col 1 -->
+  <text x="112" y="34" text-anchor="middle" fill="#fafafa" font-size="20" font-weight="700" class="sans">5</text>
+  <text x="112" y="54" text-anchor="middle" fill="#71717a" font-size="11" class="mono">PLATEFORMES (PSP · 3DS · VB · PSX · PC)</text>
+  <line x1="255" y1="16" x2="255" y2="60" stroke="#27272a"/>
+
+  <!-- Col 2 -->
+  <text x="365" y="34" text-anchor="middle" fill="#ef4444" font-size="20" font-weight="700" class="sans">6+</text>
+  <text x="365" y="54" text-anchor="middle" fill="#71717a" font-size="11" class="mono">JEUX ATLUS TRADUITS / OUTILLÉS</text>
+  <line x1="475" y1="16" x2="475" y2="60" stroke="#27272a"/>
+
+  <!-- Col 3 -->
+  <text x="585" y="34" text-anchor="middle" fill="#fafafa" font-size="20" font-weight="700" class="sans">Python · C · JS</text>
+  <text x="585" y="54" text-anchor="middle" fill="#71717a" font-size="11" class="mono">EXTRACTION, EBOOT &amp; PATCHERS WEB</text>
+  <line x1="695" y1="16" x2="695" y2="60" stroke="#27272a"/>
+
+  <!-- Col 4 -->
+  <text x="797" y="34" text-anchor="middle" fill="#fafafa" font-size="18" font-weight="700" class="sans">Grimoire du Cœur</text>
+  <text x="797" y="54" text-anchor="middle" fill="#71717a" font-size="11" class="mono">TRADUCTION &amp; OUTILS</text>
+</svg>
