@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Met à jour la section « Derniers dépôts publics » du README de profil.
-
-Sans dépendance externe (bibliothèque standard uniquement).
-Utilise GITHUB_TOKEN s'il est défini, pour éviter la limite de requêtes de l'API.
-"""
+"""Met à jour la section « Activité récente » et le total d'étoiles du README."""
 
 from __future__ import annotations
 
@@ -17,8 +13,15 @@ from pathlib import Path
 USER = "chenetulipe"
 ORGS = ["Grimoire-du-Coeur"]
 EXTRA_REPOS = ["gc-ultimate117/SMT-Synchronicity-FR-PC"]
-PROFILE_REPO = f"{USER}/{USER}"
+EXCLUDED_REPOS = {
+    f"{USER}/{USER}".lower(),
+    "grimoire-du-coeur/.github",
+    "grimoire-du-coeur/wolfsona",
+    f"{USER}/megaten-traductions-francaises",
+    f"{USER}/dds1-fr-ps2",
+}
 MAX_ROWS = 6
+MAX_DESC_LEN = 90
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 REPOS_MARKERS = ("<!-- REPOS:START -->", "<!-- REPOS:END -->")
@@ -56,31 +59,41 @@ def collect() -> list[dict]:
         if not r.get("fork")
         and not r.get("private")
         and not r.get("archived")
-        and r["full_name"].lower() != PROFILE_REPO.lower()
+        and r["full_name"].lower() not in EXCLUDED_REPOS
     ]
 
 
 def clean(text: str | None) -> str:
     if not text:
         return ""
-    return " ".join(text.replace("|", "\\|").split())
+    cleaned = " ".join(text.replace("|", "\\|").split())
+    if len(cleaned) > MAX_DESC_LEN:
+        return cleaned[: MAX_DESC_LEN - 1].rstrip() + "…"
+    return cleaned
+
+
+def format_date(iso_date: str) -> str:
+    y, m, d = iso_date[:10].split("-")
+    return f"{d}/{m}/{y}"
 
 
 def render(repos: list[dict]) -> str:
     repos = sorted(repos, key=lambda r: r["pushed_at"], reverse=True)[:MAX_ROWS]
     lines = [
         "| Projet | Description | Langage | Étoiles | Mis à jour |",
-        "| :-- | :-- | :-- | :-- | :-- |",
+        "| :--- | :--- | :---: | :---: | :---: |",
     ]
     for r in repos:
+        lang = f"`{r['language']}`" if r.get("language") else ""
+        stars = r.get("stargazers_count", 0)
         lines.append(
             "| **[{name}]({url})** | {desc} | {lang} | {stars} | {date} |".format(
                 name=r["name"],
                 url=r["html_url"],
                 desc=clean(r.get("description")),
-                lang=r.get("language") or "",
-                stars=r.get("stargazers_count", 0),
-                date=r["pushed_at"][:10],
+                lang=lang,
+                stars=f"★ {stars}" if stars else "0",
+                date=format_date(r["pushed_at"]),
             )
         )
     return "\n".join(lines)
@@ -90,7 +103,7 @@ def render_total_stars(repos: list[dict]) -> str:
     total = sum(r.get("stargazers_count", 0) for r in repos)
     return (
         f"![Étoiles au total](https://img.shields.io/badge/"
-        f"%C3%89toiles_au_total-{total}-yellow?style=for-the-badge&logo=github)"
+        f"%C3%89toiles_au_total-{total}-CE1126?style=flat-square&logo=github&labelColor=0D0D0D)"
     )
 
 

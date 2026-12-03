@@ -4,8 +4,8 @@
 
 Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein de [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur).
 
-[![Site](https://img.shields.io/badge/site-personalegrimoireducoeur.fr-002654?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/)
-[![Organisation](https://img.shields.io/badge/Grimoire--du--Coeur-CE1126?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D)](https://github.com/Grimoire-du-Coeur)
+[![Site](https://img.shields.io/badge/Site-Le_Grimoire_du_C%C5%93ur-002654?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/)
+[![Organisation](https://img.shields.io/badge/GitHub-Grimoire--du--Coeur-CE1126?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D)](https://github.com/Grimoire-du-Coeur)
 [![YouTube](https://img.shields.io/badge/YouTube-@chenetulipe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0D0D)](https://www.youtube.com/@chenetulipe)
 [![X](https://img.shields.io/badge/X-@chenetulipe15-111111?style=for-the-badge&logo=x&logoColor=white&labelColor=0D0D0D)](https://x.com/chenetulipe15)
 
@@ -13,16 +13,46 @@ Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein
 ![Étoiles au total](https://img.shields.io/badge/%C3%89toiles_au_total-84-yellow?style=for-the-badge&logo=github)
 <!-- STARS:END -->
 
+<br>
+
+[Patcher Web](https://personalegrimoireducoeur.fr/patcher/) · [Doc Persona 2](https://personalegrimoireducoeur.fr/p2is/) · [Universo Atlus FR](https://personalegrimoireducoeur.fr/#universo) · [Jaquettes FR](https://personalegrimoireducoeur.fr/covers/)
+
 </div>
 
 ---
 
 ## Ce que je fais
 
-- Extraction et réinjection de textes, scripts, `EBOOT` et polices sur PSP, 3DS, PSX, Virtual Boy et PC.
-- Patchs `xdelta` et `bsdiff` utilisables directement dans le navigateur.
-- Outils web de relecture et vérification de contraintes sur les scripts.
-- Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal*.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Romhacking & formats Atlus**<br>
+Extraction et réinjection de scripts, `EBOOT`, tables de caractères, polices accentuées et archives audio/image sur PSP, 3DS, PSX, Virtual Boy et PC.
+
+</td>
+<td width="50%" valign="top">
+
+**Patcher Web & distribution**<br>
+Patchs `xdelta` et `bsdiff` applicables côté client sur le [patcher en ligne](https://personalegrimoireducoeur.fr/patcher/), sans téléversement ni logiciel à installer.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Outils de relecture**<br>
+Scripts Python de vérification et interfaces web pour relire les dialogues en respectant les contraintes techniques de chaque jeu.
+
+</td>
+<td width="50%" valign="top">
+
+**Mods & audio**<br>
+Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal*, ainsi que des outils audio FR.
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -30,7 +60,7 @@ Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein
 
 | Jeu | Support | État | Contenu | Étoiles |
 | :--- | :---: | :---: | :--- | :---: |
-| [**Persona 2: Innocent Sin**](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) | PSP | Jouable | Traduction française (`ULES01557`), scripts, `EBOOT`, audio, textures HD, patcher `xdelta` web | [![Étoiles P2-IS-FR-PSP](https://img.shields.io/github/stars/Grimoire-du-Coeur/P2-IS-FR-PSP?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) |
+| [**Persona 2: Innocent Sin**](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) | PSP | Jouable | Traduction FR (`ULES01557`), scripts, `EBOOT`, audio, textures HD, [doc](https://personalegrimoireducoeur.fr/p2is/) & [patcher web](https://personalegrimoireducoeur.fr/patcher/) | [![Étoiles P2-IS-FR-PSP](https://img.shields.io/github/stars/Grimoire-du-Coeur/P2-IS-FR-PSP?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) |
 | [**Jack Bros.**](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) | Virtual Boy | Terminé | Traduction française v1.0, patcher `xdelta` web et outils de recompilation | [![Étoiles JackBros-FR-VB](https://img.shields.io/github/stars/Grimoire-du-Coeur/JackBros-FR-VB?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) |
 | [**SMT: Synchronicity Prologue**](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) | PC | Jouable | Traduction française, patch différentiel, accents, textures, manuel traduit et Discord RPC | [![Étoiles SMT-Synchronicity-FR-PC](https://img.shields.io/github/stars/gc-ultimate117/SMT-Synchronicity-FR-PC?style=flat-square&color=CE1126&labelColor=0D0D0D&logo=github)](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) |
 
@@ -40,7 +70,7 @@ Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein
 
 | Dépôt | Type | Description |
 | :--- | :--- | :--- |
-| [**megatraducteur-covers-persona**](https://github.com/chenetulipe/megatraducteur-covers-persona) | Mod Reloaded-II | Covers FR de MegaTraducteur pour *Persona 5 Royal*, *Persona 4 Golden* et *Persona 3 Reload* |
+| [**megatraducteur-covers-persona**](https://github.com/chenetulipe/megatraducteur-covers-persona) | Mod Reloaded-II | Covers FR de MegaTraducteur pour *Persona 5 Royal*, *Persona 4 Golden* et *Persona 3 Reload* ([aperçu](https://personalegrimoireducoeur.fr/covers/)) |
 | [**P5R-FR-AUDIO-LAB**](https://github.com/chenetulipe/P5R-FR-AUDIO-LAB) | Python | Outils audio pour *Persona 5 Royal* |
 
 ---
