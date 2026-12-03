@@ -4,18 +4,17 @@
 
 Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein de [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur).
 
-[![Site](https://img.shields.io/badge/Site-Le_Grimoire_du_C%C5%93ur-002654?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/)
-[![Organisation](https://img.shields.io/badge/GitHub-Grimoire--du--Coeur-CE1126?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D)](https://github.com/Grimoire-du-Coeur)
+[![Site](https://img.shields.io/badge/Le_Grimoire_du_C%C5%93ur-002654?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://personalegrimoireducoeur.fr/)
+[![Organisation](https://img.shields.io/badge/Grimoire--du--Coeur-CE1126?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Grimoire-du-Coeur)
 [![YouTube](https://img.shields.io/badge/YouTube-@chenetulipe-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0D0D0D)](https://www.youtube.com/@chenetulipe)
 [![X](https://img.shields.io/badge/X-@chenetulipe15-111111?style=for-the-badge&logo=x&logoColor=white&labelColor=0D0D0D)](https://x.com/chenetulipe15)
 
 <!-- STARS:START -->
 ![Étoiles au total](https://img.shields.io/badge/%C3%89toiles_au_total-81-CE1126?style=flat-square&logo=github&labelColor=0D0D0D)
 <!-- STARS:END -->
-
-<br>
-
-[Patcher Web](https://personalegrimoireducoeur.fr/patcher/) · [Doc Persona 2](https://personalegrimoireducoeur.fr/p2is/) · [Universo Atlus FR](https://personalegrimoireducoeur.fr/#universo) · [Jaquettes FR](https://personalegrimoireducoeur.fr/covers/)
+[![Patcher Web](https://img.shields.io/badge/Patcher_Web-xdelta_%2F_ips-18181B?style=flat-square&logo=webassembly&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/patcher/)
+[![Doc Persona 2](https://img.shields.io/badge/Doc-Persona_2_IS-18181B?style=flat-square&logo=gitbook&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/p2is/)
+[![Universo Atlus FR](https://img.shields.io/badge/Catalogue-Universo_Atlus_FR-18181B?style=flat-square&logo=bookstack&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/#universo)
 
 </div>
 
