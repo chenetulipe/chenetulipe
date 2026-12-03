@@ -44,10 +44,6 @@ Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein
 | :--- | :--- | :--- |
 | [**megatraducteur-covers-persona**](https://github.com/chenetulipe/megatraducteur-covers-persona) | Mod Reloaded-II | Covers FR de MegaTraducteur pour *Persona 5 Royal*, *Persona 4 Golden* et *Persona 3 Reload* |
 | [**P5R-FR-AUDIO-LAB**](https://github.com/chenetulipe/P5R-FR-AUDIO-LAB) | Python | Outils audio pour *Persona 5 Royal* |
-| [**Persona2-PSP-Recomp**](https://github.com/chenetulipe/Persona2-PSP-Recomp) | Recompilation | Travaux de recompilation sur *Persona 2* (PSP) |
-| [**p1-relecture**](https://github.com/Grimoire-du-Coeur/p1-relecture) | Outil web | Relecture des scripts de *Persona 1* avec vérification des contraintes du jeu |
-| [**p2is-relecture**](https://github.com/chenetulipe/p2is-relecture) | Outil web | Relecture de *Persona 2: Innocent Sin* et propositions via Discord |
-| [**JsonVerify**](https://github.com/chenetulipe/JsonVerify) | Outillage | Vérification des fichiers `.json` de *Persona 2: Innocent Sin* |
 
 ---
 
