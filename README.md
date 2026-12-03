@@ -10,6 +10,7 @@ Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein
 [![X](https://img.shields.io/badge/X-@chenetulipe15-111111?style=for-the-badge&logo=x&logoColor=white&labelColor=0D0D0D)](https://x.com/chenetulipe15)
 
 <!-- STARS:START -->
+![Étoiles au total](https://img.shields.io/badge/%C3%89toiles_au_total-84-yellow?style=for-the-badge&logo=github)
 <!-- STARS:END -->
 
 </div>
@@ -57,6 +58,14 @@ Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein
 ## Activité récente
 
 <!-- REPOS:START -->
+| Projet | Description | Langage | Étoiles | Mis à jour |
+| :-- | :-- | :-- | :-- | :-- |
+| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction française (Patch FR + Pack de Textures HD) de Persona 2: Innocent Sin (PSP). Inclut les outils d'extraction, de traduction et de réinjection des scripts de dialogue, de l'EBOOT, des fichiers audio et des images, ainsi qu'un patcher xdelta web. | Python | 58 | 2026-12-03 |
+| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'extraction, de vérification et de réinjection du texte, sans aucune donnée du jeu. | Python | 2 | 2026-12-03 |
+| **[megaten-traductions-francaises](https://github.com/chenetulipe/megaten-traductions-francaises)** | Répertoire centralisé des patchs de traduction amateurs (fan-trads) français pour la franchise Megami Tensei et Persona. |  | 2 | 2026-11-30 |
+| **[megatraducteur-covers-persona](https://github.com/chenetulipe/megatraducteur-covers-persona)** | Mod Reloaded-II : covers FR de MegaTraducteur dans P5R, P4G et P3R | Python | 2 | 2026-11-30 |
+| **[.github](https://github.com/Grimoire-du-Coeur/.github)** | Profil public de l'organisation Grimoire du Coeur |  | 0 | 2026-11-21 |
+| **[P1-FR-PSP](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** | Traduction francaise amateur de Shin Megami Tensei: Persona (PSP) | Python | 10 | 2026-11-20 |
 <!-- REPOS:END -->
 
 <sub>Mis à jour chaque jour par GitHub Actions.</sub>
