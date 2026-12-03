@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="100%" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" stroke="#18181b" stroke-width="1"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" fill-opacity="0.28"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .cursor { animation: blink 1.1s infinite; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="860" height="220" rx="10" fill="#09090b"/>
+  <rect width="860" height="220" rx="10" fill="url(#grid)"/>
+
+  <!-- Barre diagonale Atlus -->
+  <polygon points="0,0 18,0 0,220" fill="url(#accent)"/>
+  <polygon points="842,0 860,0 860,220 824,220" fill="#18181b"/>
+  <line x1="842" y1="0" x2="824" y2="220" stroke="#dc2626" stroke-width="1.5" stroke-opacity="0.6"/>
+
+  <!-- Top bar -->
+  <text x="42" y="42" fill="#71717a" font-size="11" letter-spacing="2.5" class="mono">GRIMOIRE DU CŒUR // ROMHACKING ATLUS FR</text>
+  <circle cx="792" cy="38" r="4" fill="#ef4444" class="pulse"/>
+  <text x="734" y="42" fill="#a1a1aa" font-size="11" letter-spacing="1.5" class="mono">ACTIVE</text>
+
+  <!-- Titre -->
+  <text x="42" y="108" fill="#fafafa" font-size="48" font-weight="800" letter-spacing="-1.5" class="sans">chene</text>
+  <rect x="192" y="74" width="12" height="36" fill="#ef4444" class="cursor"/>
+
+  <!-- Sous-titre brut -->
+  <text x="42" y="142" fill="#a1a1aa" font-size="14" class="mono">Reverse-engineering, scripts, EBOOT, polices &amp; patchers web.</text>
+
+  <!-- Plateformes -->
+  <g transform="translate(42, 166)">
+    <rect x="0" y="0" width="46" height="24" rx="4" fill="#18181b" stroke="#27272a"/>
+    <text x="23" y="16" text-anchor="middle" fill="#e4e4e7" font-size="11" class="mono">PSP</text>
+
+    <rect x="54" y="0" width="46" height="24" rx="4" fill="#18181b" stroke="#27272a"/>
+    <text x="77" y="16" text-anchor="middle" fill="#e4e4e7" font-size="11" class="mono">3DS</text>
+
+    <rect x="108" y="0" width="46" height="24" rx="4" fill="#18181b" stroke="#27272a"/>
+    <text x="131" y="16" text-anchor="middle" fill="#e4e4e7" font-size="11" class="mono">PSX</text>
+
+    <rect x="162" y="0" width="40" height="24" rx="4" fill="#18181b" stroke="#27272a"/>
+    <text x="182" y="16" text-anchor="middle" fill="#e4e4e7" font-size="11" class="mono">VB</text>
+
+    <rect x="210" y="0" width="40" height="24" rx="4" fill="#18181b" stroke="#27272a"/>
+    <text x="230" y="16" text-anchor="middle" fill="#e4e4e7" font-size="11" class="mono">PC</text>
+  </g>
+
+  <!-- Emblème géométrique droite -->
+  <g transform="translate(715, 118)" stroke="#dc2626" stroke-width="1.2">
+    <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="#dc2626" fill-opacity="0.06"/>
+    <polygon points="0,-36 31,-18 31,18 0,36 -31,18 -31,-18" stroke-opacity="0.6"/>
+    <line x1="-58" y1="0" x2="58" y2="0" stroke-opacity="0.25"/>
+    <line x1="0" y1="-64" x2="0" y2="64" stroke-opacity="0.25"/>
+    <circle cx="0" cy="0" r="6" fill="#ef4444" stroke="none"/>
+  </g>
+
+  <!-- Scanlines + bordure -->
+  <rect width="860" height="220" rx="10" fill="url(#scan)"/>
+  <rect x="0.5" y="0.5" width="859" height="219" rx="9.5" stroke="#27272a"/>
+</svg>

@@ -1,90 +1,29 @@
 <div align="center">
-
-# Salut, moi c'est chene
-
-Je fais de la fan-traduction française de jeux Atlus (Persona, Shin Megami Tensei) et les outils qui vont avec.
-
-[![Site](https://img.shields.io/badge/Le_Grimoire_du_Cœur-CE1126?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://personalegrimoireducoeur.fr/)
-[![Organisation](https://img.shields.io/badge/Grimoire--du--Coeur-002654?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Grimoire-du-Coeur)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@chenetulipe)
-[![X](https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/chenetulipe15)
-
+  <img src="./banner.svg" alt="chene — Grimoire du Cœur" width="100%" />
+  <br /><br />
+  <a href="https://personalegrimoireducoeur.fr/">personalegrimoireducoeur.fr</a> ·
+  <a href="https://github.com/Grimoire-du-Coeur">Grimoire-du-Coeur</a> ·
+  <a href="https://www.youtube.com/@chenetulipe">YouTube</a> ·
+  <a href="https://x.com/chenetulipe15">X</a>
+  <br /><br />
+  <!-- STARS:START -->
+  <!-- STARS:END -->
 </div>
 
 ---
 
-## À propos
+### Patchs & outils
 
-Je suis membre de [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur), un projet communautaire qui regroupe des patchs français pour des jeux Atlus jamais sortis en français.
-
-Mon travail consiste surtout à ouvrir les formats des jeux (scripts, EBOOT, textures, interfaces, tables de caractères) pour en extraire le texte, le traduire, puis le réinjecter. J'écris pour cela des outils en Python et des patchers web qui tournent en local. Les jeux traités sont sur PSP, Virtual Boy et PC.
-
-Si tu bosses sur une fan-traduction Atlus ou que tu as une question sur le romhacking ou les patchs `xdelta` / `bsdiff`, n'hésite pas à écrire.
-
----
-
-## Projets
-
-| Projet | Description | Plateforme | Étoiles |
-| :-- | :-- | :-- | :-- |
-| [P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) | Traduction française de *Persona 2: Innocent Sin*. Pack de textures HD, outils d'extraction et de réinjection (scripts, EBOOT, audio, images), patcher `xdelta` web. | PSP | [![Étoiles](https://img.shields.io/github/stars/Grimoire-du-Coeur/P2-IS-FR-PSP?style=flat-square&logo=github&label=)](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/stargazers) |
-| [JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) | Traduction française complète de *Jack Bros.*. Patcher web local, outils de recompilation, documentation de romhacking. | Virtual Boy | [![Étoiles](https://img.shields.io/github/stars/Grimoire-du-Coeur/JackBros-FR-VB?style=flat-square&logo=github&label=)](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB/stargazers) |
-| [SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) | Adaptation française de *SMT: Synchronicity Prologue*. Patch différentiel local, textures FR, accents, manuel traduit, Discord Rich Presence. | PC | [![Étoiles](https://img.shields.io/github/stars/gc-ultimate117/SMT-Synchronicity-FR-PC?style=flat-square&logo=github&label=)](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC/stargazers) |
-| [Le Grimoire du Cœur](https://personalegrimoireducoeur.fr/) | Site de la communauté : patchs FR, projets en cours, catalogue des jeux Atlus disponibles en français. | Web | |
+| Jeu | Support | Contenu |
+| :-- | :-- | :-- |
+| [**Persona 2: Innocent Sin**](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) | PSP | Patch FR, textures HD, outils scripts / `EBOOT` / audio / images, patcher `xdelta` web |
+| [**Persona Q2: New Cinema Labyrinth**](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS) | 3DS | Extraction, vérification et réinjection de texte |
+| [**Shin Megami Tensei: Persona**](https://github.com/Grimoire-du-Coeur/P1-FR-PSP) | PSP | Traduction FR + [outil de relecture web](https://github.com/Grimoire-du-Coeur/p1-relecture) |
+| [**Jack Bros.**](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB) | Virtual Boy | Traduction FR intégrale v1.0, patcher web local, outils de recompilation |
+| [**Shin Megami Tensei II**](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX) | PSX | Fan-traduction FR et outillage |
+| [**SMT: Synchronicity Prologue**](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC) | PC | Patch différentiel, accents, textures FR, manuel traduit, Discord RPC |
 
 ---
-
-## Derniers dépôts
 
 <!-- REPOS:START -->
-| Projet | Description | Langage | Étoiles | Mis à jour |
-| :-- | :-- | :-- | :-- | :-- |
-| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction FR de Persona 2: Innocent Sin (PSP) | | | |
-| **[JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** | Traduction française intégrale de Jack Bros. (Virtual Boy) | | | |
-| **[SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** | Adaptation française de SMT: Synchronicity Prologue (PC) | | | |
 <!-- REPOS:END -->
-
-<sub>Tableau mis à jour chaque jour par une GitHub Action.</sub>
-
----
-
-## Langages
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Batch](https://img.shields.io/badge/Batch-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
----
-
-## Statistiques GitHub
-
-<div align="center">
-
-<!-- STARS:START -->
-<!-- STARS:END -->
-
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chenetulipe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Statistiques GitHub de chenetulipe" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenetulipe&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="Langages les plus utilisés" />
-
-<img src="https://streak-stats.demolab.com/?user=chenetulipe&theme=tokyonight&hide_border=true" alt="Série de contributions" />
-
-</div>
-
----
-
-## Contact
-
-- GitHub : [@chenetulipe](https://github.com/chenetulipe)
-- Organisation : [Grimoire-du-Coeur](https://github.com/Grimoire-du-Coeur)
-- Site : [personalegrimoireducoeur.fr](https://personalegrimoireducoeur.fr/)
-- YouTube : [@chenetulipe](https://www.youtube.com/@chenetulipe)
-- X : [@chenetulipe15](https://x.com/chenetulipe15)
