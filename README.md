@@ -69,7 +69,7 @@ Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal
 
 | Dépôt | Type | Description |
 | :--- | :--- | :--- |
-| [**megatraducteur-covers-persona**](https://github.com/chenetulipe/megatraducteur-covers-persona) | Mod Reloaded-II | Covers FR de MegaTraducteur pour *Persona 5 Royal*, *Persona 4 Golden* et *Persona 3 Reload* ([aperçu](https://personalegrimoireducoeur.fr/covers/)) |
+| [**megatraducteur-covers-persona**](https://github.com/chenetulipe/megatraducteur-covers-persona) | Mod Reloaded-II | Covers FR de MegaTraducteur pour *Persona 5 Royal*, *Persona 4 Golden* et *Persona 3 Reload* |
 | [**P5R-FR-AUDIO-LAB**](https://github.com/chenetulipe/P5R-FR-AUDIO-LAB) | Python | Outils audio pour *Persona 5 Royal* |
 
 ---
