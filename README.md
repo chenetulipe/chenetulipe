@@ -89,12 +89,12 @@ Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal
 <!-- REPOS:START -->
 | Projet | Description | Langage | Étoiles | Mis à jour |
 | :--- | :--- | :---: | :---: | :---: |
-| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 05/12/2026 |
+| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 06/12/2026 |
+| **[P5R-FR-AUDIO-LAB](https://github.com/chenetulipe/P5R-FR-AUDIO-LAB)** |  | `Python` | 0 | 06/12/2026 |
 | **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction française (Patch FR + Pack de Textures HD) de Persona 2: Innocent Sin (PSP… | `Python` | ★ 58 | 05/12/2026 |
 | **[SMT-II-FR-PSX](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX)** | Fan Traduction de Shin Megami Tensei II version PSX | `Python` | ★ 2 | 04/12/2026 |
 | **[megatraducteur-covers-persona](https://github.com/chenetulipe/megatraducteur-covers-persona)** | Mod Reloaded-II : covers FR de MegaTraducteur dans P5R, P4G et P3R | `Python` | ★ 2 | 30/11/2026 |
 | **[P1-FR-PSP](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** | Traduction francaise amateur de Shin Megami Tensei: Persona (PSP) | `Python` | ★ 10 | 20/11/2026 |
-| **[isleworks](https://github.com/chenetulipe/isleworks)** |  | `CSS` | 0 | 15/11/2026 |
 <!-- REPOS:END -->
 
 <sub>Mis à jour chaque jour par GitHub Actions.</sub>
