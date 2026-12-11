@@ -89,7 +89,7 @@ Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal
 <!-- REPOS:START -->
 | Projet | Description | Langage | Étoiles | Mis à jour |
 | :--- | :--- | :---: | :---: | :---: |
-| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 10/12/2026 |
+| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 11/12/2026 |
 | **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction française (Patch FR + Pack de Textures HD) de Persona 2: Innocent Sin (PSP… | `Python` | ★ 58 | 10/12/2026 |
 | **[megatraducteur-covers-persona](https://github.com/chenetulipe/megatraducteur-covers-persona)** | Mod Reloaded-II : covers FR de MegaTraducteur dans P5R, P4G et P3R | `Python` | ★ 2 | 09/12/2026 |
 | **[P5R-FR-AUDIO-LAB](https://github.com/chenetulipe/P5R-FR-AUDIO-LAB)** |  | `Python` | 0 | 06/12/2026 |
