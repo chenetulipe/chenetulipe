@@ -90,11 +90,11 @@ Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal
 | Projet | Description | Langage | Étoiles | Mis à jour |
 | :--- | :--- | :---: | :---: | :---: |
 | **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 16/12/2026 |
-| **[P1-FR-PSP](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** | Traduction francaise amateur de Shin Megami Tensei: Persona (PSP) | `Python` | ★ 10 | 15/12/2026 |
-| **[SMT-II-FR-PSX](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX)** | Fan Traduction de Shin Megami Tensei II version PSX | `Python` | ★ 2 | 15/12/2026 |
-| **[p1-relecture](https://github.com/Grimoire-du-Coeur/p1-relecture)** | Outil web de relecture de la traduction francaise de Shin Megami Tensei: Persona (PSP) :… | `JavaScript` | 0 | 15/12/2026 |
-| **[JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** | Patch de traduction française intégrale (v1.0), Web Patcher xdelta et outils pour Jack Br… | `Python` | ★ 3 | 15/12/2026 |
-| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction française (Patch FR + Pack de Textures HD) de Persona 2: Innocent Sin (PSP… | `Python` | ★ 58 | 15/12/2026 |
+| **[SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** | Fan Traduction du prologue de SMT Strange Journey: Shin Megami Tensei Synchonicity Prolog… | `C` | ★ 3 | 16/12/2026 |
+| **[SMT-II-FR-PSX](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX)** | Fan Traduction de Shin Megami Tensei II version PSX | `Python` | ★ 2 | 16/12/2026 |
+| **[JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** | Patch de traduction française intégrale (v1.0), Web Patcher xdelta et outils pour Jack Br… | `Python` | ★ 3 | 16/12/2026 |
+| **[p1-relecture](https://github.com/Grimoire-du-Coeur/p1-relecture)** | Outil web de relecture de la traduction francaise de Shin Megami Tensei: Persona (PSP) :… | `JavaScript` | 0 | 16/12/2026 |
+| **[P1-FR-PSP](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** | Traduction francaise amateur de Shin Megami Tensei: Persona (PSP) | `Python` | ★ 10 | 16/12/2026 |
 <!-- REPOS:END -->
 
 <sub>Mis à jour chaque jour par GitHub Actions.</sub>
