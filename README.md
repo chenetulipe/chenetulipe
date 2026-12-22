@@ -89,12 +89,12 @@ Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal
 <!-- REPOS:START -->
 | Projet | Description | Langage | Étoiles | Mis à jour |
 | :--- | :--- | :---: | :---: | :---: |
-| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 21/12/2026 |
-| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction française (Patch FR + Pack de Textures HD) de Persona 2: Innocent Sin (PSP… | `Python` | ★ 58 | 21/12/2026 |
+| **[patcher](https://github.com/Grimoire-du-Coeur/patcher)** | Patcher en ligne du Grimoire du Cœur : bibliothèque JavaScript pour appliquer un patch RO… | `JavaScript` | 0 | 22/12/2026 |
+| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 22/12/2026 |
+| **[signalements](https://github.com/Grimoire-du-Coeur/signalements)** | Captures jointes aux signalements de bugs envoyés depuis personalegrimoireducoeur.fr/sign… | `JavaScript` | 0 | 22/12/2026 |
+| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction française (Patch FR + Pack de Textures HD) de Persona 2: Innocent Sin (PSP… | `Python` | ★ 58 | 22/12/2026 |
 | **[P1-FR-PSP](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** | Traduction francaise amateur de Shin Megami Tensei: Persona (PSP) | `Python` | ★ 11 | 19/12/2026 |
-| **[signalements](https://github.com/Grimoire-du-Coeur/signalements)** | Captures jointes aux signalements de bugs envoyés depuis personalegrimoireducoeur.fr/sign… |  | 0 | 19/12/2026 |
 | **[SMT-Synchronicity-FR-PC](https://github.com/gc-ultimate117/SMT-Synchronicity-FR-PC)** | Fan Traduction du prologue de SMT Strange Journey: Shin Megami Tensei Synchonicity Prolog… | `C` | ★ 3 | 16/12/2026 |
-| **[SMT-II-FR-PSX](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX)** | Fan Traduction de Shin Megami Tensei II version PSX | `Python` | ★ 2 | 16/12/2026 |
 <!-- REPOS:END -->
 
 <sub>Mis à jour chaque jour par GitHub Actions.</sub>
