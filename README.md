@@ -10,7 +10,7 @@ Traductions françaises et outils de romhacking pour les jeux **Atlus**, au sein
 [![X](https://img.shields.io/badge/X-@chenetulipe15-111111?style=for-the-badge&logo=x&logoColor=white&labelColor=0D0D0D)](https://x.com/chenetulipe15)
 
 <!-- STARS:START -->
-![Étoiles au total](https://img.shields.io/badge/%C3%89toiles_au_total-83-CE1126?style=flat-square&logo=github&labelColor=0D0D0D)
+![Étoiles au total](https://img.shields.io/badge/%C3%89toiles_au_total-84-CE1126?style=flat-square&logo=github&labelColor=0D0D0D)
 <!-- STARS:END -->
 [![Patcher Web](https://img.shields.io/badge/Patcher_Web-xdelta_%2F_ips-18181B?style=flat-square&logo=webassembly&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/patcher/)
 [![Doc Persona 2](https://img.shields.io/badge/Doc-Persona_2_IS-18181B?style=flat-square&logo=gitbook&logoColor=white&labelColor=0D0D0D)](https://personalegrimoireducoeur.fr/p2is/)
@@ -89,10 +89,10 @@ Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal
 <!-- REPOS:START -->
 | Projet | Description | Langage | Étoiles | Mis à jour |
 | :--- | :--- | :---: | :---: | :---: |
-| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 25/12/2026 |
+| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 26/12/2026 |
+| **[site](https://github.com/Grimoire-du-Coeur/site)** | Site du Grimoire du Cœur : traductions françaises de Persona et Shin Megami Tensei (P2, P… | `HTML` | ★ 1 | 26/12/2026 |
+| **[TOR](https://github.com/chenetulipe/TOR)** | T.O.R: Technology, Ores & Resources. A NeoForge 1.21.1 mod with crystal machines, grottos… |  | ★ 1 | 25/12/2026 |
 | **[p1-relecture](https://github.com/Grimoire-du-Coeur/p1-relecture)** | Outil web de relecture de la traduction francaise de Shin Megami Tensei: Persona (PSP) :… | `JavaScript` | 0 | 25/12/2026 |
-| **[site](https://github.com/Grimoire-du-Coeur/site)** | Site du Grimoire du Cœur : traductions françaises de Persona et Shin Megami Tensei (P2, P… | `HTML` | ★ 1 | 25/12/2026 |
-| **[TOR](https://github.com/chenetulipe/TOR)** | T.O.R: Technology, Ores & Resources. A NeoForge 1.21.1 mod with crystal machines, grottos… |  | 0 | 24/12/2026 |
 | **[P1-FR-PSP](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** | Traduction francaise amateur de Shin Megami Tensei: Persona (PSP) | `Python` | ★ 11 | 24/12/2026 |
 | **[SMT-II-FR-PSX](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX)** | Fan Traduction de Shin Megami Tensei II version PSX | `Python` | ★ 2 | 23/12/2026 |
 <!-- REPOS:END -->
