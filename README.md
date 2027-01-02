@@ -89,12 +89,12 @@ Mods Reloaded-II pour *Persona 3 Reload*, *Persona 4 Golden* et *Persona 5 Royal
 <!-- REPOS:START -->
 | Projet | Description | Langage | Étoiles | Mis à jour |
 | :--- | :--- | :---: | :---: | :---: |
-| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 01/01/2027 |
+| **[PQ2-FR-3DS](https://github.com/Grimoire-du-Coeur/PQ2-FR-3DS)** | Fan-traduction française de Persona Q2: New Cinema Labyrinth (Nintendo 3DS). Outils d'ext… | `Python` | ★ 2 | 02/01/2027 |
+| **[site](https://github.com/Grimoire-du-Coeur/site)** | Site du Grimoire du Cœur : traductions françaises de Persona et Shin Megami Tensei (P2, P… | `HTML` | ★ 1 | 01/01/2027 |
+| **[JackBros-FR-VB](https://github.com/Grimoire-du-Coeur/JackBros-FR-VB)** | Patch de traduction française intégrale (v1.0), Web Patcher xdelta et outils pour Jack Br… | `Python` | ★ 3 | 01/01/2027 |
+| **[P1-FR-PSP](https://github.com/Grimoire-du-Coeur/P1-FR-PSP)** | Shin Megami Tensei: Persona (PSP) en français : 100 % traduit, cinématiques sous-titrées,… | `Python` | ★ 11 | 01/01/2027 |
 | **[SMT-II-FR-PSX](https://github.com/Grimoire-du-Coeur/SMT-II-FR-PSX)** | Fan Traduction de Shin Megami Tensei II version PSX | `Python` | ★ 2 | 01/01/2027 |
 | **[TOR](https://github.com/chenetulipe/TOR)** | T.O.R: Technology, Ores & Resources. A NeoForge 1.21.1 mod with crystal machines, grottos… |  | ★ 1 | 01/01/2027 |
-| **[site](https://github.com/Grimoire-du-Coeur/site)** | Site du Grimoire du Cœur : traductions françaises de Persona et Shin Megami Tensei (P2, P… | `HTML` | ★ 1 | 01/01/2027 |
-| **[P2-IS-FR-PSP](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP)** | Fan-traduction française (Patch FR + Pack de Textures HD) de Persona 2: Innocent Sin (PSP… | `Python` | ★ 59 | 01/01/2027 |
-| **[smt-ezweb-re](https://github.com/chenetulipe/smt-ezweb-re)** | Reverse-engineering of Shin Megami Tensei EZ (真・女神転生-EZ, Atlus BREW/EZweb) on Melange/Blu… | `Python` | 0 | 31/12/2026 |
 <!-- REPOS:END -->
 
 <sub>Mis à jour chaque jour par GitHub Actions.</sub>
